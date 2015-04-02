@@ -6,7 +6,7 @@ The Drools plugin version 1.0.0 will work out-of-the-box with Grails versions 2.
 
 The problem lies with different Spring versions. Drools can require a later version than the one that ships with a particular Grails version, and Ivy will evict the earlier Spring version required by Grails. Even if you declare the plugin's Drools dependencies with a different version in your application's `BuildConfig.groovy` file, Ivy will still use the version defined in the plugin and evict the one required by Grails.
 
-The plugin will work with Grails 2.2.x if you use Drools `6.1.0.Final`. It might work with Grails 2.1.x if you use `Drools 6.0.0.Final` although I have not tested it.
+The plugin will work with Grails 2.2.x if you use Drools `6.1.0.Final`. It might work with Grails 2.1.x if you use Drools `6.0.0.Final` although I have not tested it.
 
 #### How-to
 
