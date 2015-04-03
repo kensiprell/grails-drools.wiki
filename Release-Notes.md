@@ -6,7 +6,7 @@ Version 1.0.0, 3 April 2015
     * Load rule files on classpath using ‘/‘ instead of ‘.'
     * Rule files must have a "drl" or "rule” suffix
 
-* No longer linked to [Burt Beckwith's fork](https://github.com/burtbeckwith/grails-drools) in order to use local [issues](https://github.com/kensiprell/grails-drools/issues?state=open) and pull requests
+* No longer linked to [Burt Beckwith's fork](https://github.com/burtbeckwith/grails-drools) in order to use local [issues](https://github.com/kensiprell/grails-drools/issues) and pull requests
 
 * Update Drools to 6.2.0.Final
 
