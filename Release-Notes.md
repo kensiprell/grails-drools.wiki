@@ -1,3 +1,7 @@
+Version 1.0.1, 19 April 2015
+
+* Fix [issue #3](https://github.com/kensiprell/grails-drools/issues/3)
+
 Version 1.0.0, 3 April 2015
 
 * [Breaking Changes](https://github.com/kensiprell/grails-drools#breaking-changes):
