@@ -1,3 +1,15 @@
+Version 1.1.0, 17 May 2015
+
+* Changed default `DroolsRule` property from “rule” to “ruleText” because rule is a reserved word in SQL Server. However, you should not have to change your application. `DroolsService` will work with both.
+
+* Added two methods to the [DroolsService](https://github.com/kensiprell/grails-drools/blob/master/grails-app/services/grails/plugin/drools/DroolsService.groovy) that allow using text as rules.
+    * `executeFromText(String text, List facts)`
+    * `fireFromText(String text, List facts)`
+
+* If you start your app with `grails -reloading run-app`, changes to the following files will be reloaded.
+    * `src/resources/${grails.plugin.drools.drlFileLocation}/**/*.drl`
+    * `src/resources/${grails.plugin.drools.drlFileLocation}/**/*.rule`
+
 Version 1.0.1, 19 April 2015
 
 * Fix [issue #3](https://github.com/kensiprell/grails-drools/issues/3)
