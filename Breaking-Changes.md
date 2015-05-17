@@ -1,5 +1,5 @@
 ## Breaking Changes
-If you are upgrading from version 0.9.3, there are some breaking changes you will have to address. 
+If you are upgrading from version 0.9.x, there are some breaking changes you will have to address. 
 ### Rule File Directory
 Rule files and subdirectories must be located under `src/resources/`. You can no longer use some arbitrary file system path. This change and the one discussed below were required to align the plugin with Drools conventions.
 
