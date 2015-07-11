@@ -1,3 +1,9 @@
+Version 1.1.1, 11 July 2015
+
+* Fixed [issue #9](https://github.com/kensiprell/grails-drools/issues/9).
+
+* Tested with Grails 2.5.0.
+
 Version 1.1.0, 17 May 2015
 
 * Changed default `DroolsRule` property from “rule” to “ruleText” because rule is a reserved word in SQL Server. However, you should not have to change your application. `DroolsService` will work with both.
